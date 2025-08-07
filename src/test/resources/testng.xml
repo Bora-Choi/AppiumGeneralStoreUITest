@@ -1,0 +1,8 @@
+<suite name="MySuite">
+    <test name="GeneralStoreTests">
+        <classes>
+            <class name="com.boratest.AppiumGeneralStoreUITest.GeneralStoreTest"/>
+            <class name="com.boratest.AppiumGeneralStoreUITest.HybridTest"/>
+        </classes>
+    </test>
+</suite>
